@@ -6,6 +6,7 @@
 #creates the individual contrast files
 #activation for the word category is always positive, while negative activation means the matches
 #category was more active
+# This code came largely from Jeremy in later stages of analysis - where activation is less or more than base
 
 # USER-CONFIGURABLE TIME WINDOWS
 # Modify these ranges as needed for your analysis
